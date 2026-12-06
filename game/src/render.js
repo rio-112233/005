@@ -135,6 +135,8 @@ export function createRenderer(canvas) {
       context.fill();
     }
     text(`${Math.ceil(state.timeLeft)}s left`, x + 24, 196, 18, PALETTE.muted);
+    // Subtle drop shadow so the score stays readable over the panel.
+    text(`Score ${state.score}`, x + 498, 198, 20, 'rgba(0, 0, 0, 0.45)', 'right', true);
     text(`Score ${state.score}`, x + 496, 196, 20, PALETTE.text, 'right', true);
     // Golden letter banner.
     context.fillStyle = '#4a3d16';
